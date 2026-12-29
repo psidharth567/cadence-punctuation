@@ -2,7 +2,7 @@
 
 A punctuation restoration model for English and 22 Indic languages, based on Gemma-3-1B.
 
-[Paper](https://arxiv.org/abs/2506.03793) | [PyPI](https://pypi.org/project/cadence-punctuation/) | [Model on Hugging Face](https://huggingface.co/ai4bharat/Cadence)
+[Paper (Findings of IJCNLP-AACL 2025)](https://aclanthology.org/2025.findings-ijcnlp.110/) | [arXiv](https://arxiv.org/abs/2506.03793) | [PyPI](https://pypi.org/project/cadence-punctuation/) | [Model on Hugging Face](https://huggingface.co/ai4bharat/Cadence)
 
 The model is gated: request access on Hugging Face and run `hf auth login` before the first download.
 
@@ -164,11 +164,29 @@ result = model.punctuate([long_text, short_text],batch_size=batch_size)
 ## Citation
 
 ```bibtex
-@article{pulipaka2025mark,
-  title   = {Mark My Words: A Robust Multilingual Model for Punctuation in Text and Speech Transcripts},
-  author  = {Pulipaka, Sidharth and Jain, Sparsh and Sankar, Ashwin and Dabre, Raj},
-  journal = {arXiv preprint arXiv:2506.03793},
-  year    = {2025}
+@inproceedings{pulipaka-etal-2025-mark,
+    title = "Mark My Words: A Robust Multilingual Model for Punctuation in Text and Speech Transcripts",
+    author = "Pulipaka, Sidharth  and
+      Sankar, Ashwin  and
+      Dabre, Raj",
+    editor = "Inui, Kentaro  and
+      Sakti, Sakriani  and
+      Wang, Haofen  and
+      Wong, Derek F.  and
+      Bhattacharyya, Pushpak  and
+      Banerjee, Biplab  and
+      Ekbal, Asif  and
+      Chakraborty, Tanmoy  and
+      Singh, Dhirendra Pratap",
+    booktitle = "Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the {A}sia-Pacific Chapter of the {A}ssociation for {C}omputational {L}inguistics",
+    month = dec,
+    year = "2025",
+    address = "Mumbai, India",
+    publisher = "The Asian Federation of Natural Language Processing and The Association for Computational Linguistics",
+    url = "https://aclanthology.org/2025.findings-ijcnlp.110/",
+    doi = "10.18653/v1/2025.findings-ijcnlp.110",
+    pages = "1758--1776",
+    ISBN = "979-8-89176-303-6"
 }
 ```
 
