@@ -1,12 +1,10 @@
 # Cadence
 
-A multilingual punctuation restoration model based on Gemma-3-1b
+A punctuation restoration model for English and 22 Indic languages, based on Gemma-3-1B.
 
-Paper: [arXiv](https://arxiv.org/abs/2506.03793)
+[Paper](https://arxiv.org/abs/2506.03793) | [PyPI](https://pypi.org/project/cadence-punctuation/) | [Model on Hugging Face](https://huggingface.co/ai4bharat/Cadence)
 
-Pypi: [Link](https://pypi.org/project/cadence-punctuation/)
-
-HuggingFace: [Link](https://huggingface.co/ai4bharat/Cadence)
+The model is gated: request access on Hugging Face and run `hf auth login` before the first download.
 
 ## Features
 - **Multilingual Support**: English + 22 Indic languages
@@ -163,5 +161,17 @@ short_text = "a short text"
 result = model.punctuate([long_text, short_text],batch_size=batch_size)
 ```
 
+## Citation
+
+```bibtex
+@article{pulipaka2025mark,
+  title   = {Mark My Words: A Robust Multilingual Model for Punctuation in Text and Speech Transcripts},
+  author  = {Pulipaka, Sidharth and Jain, Sparsh and Sankar, Ashwin and Dabre, Raj},
+  journal = {arXiv preprint arXiv:2506.03793},
+  year    = {2025}
+}
+```
+
 ## License
-MIT License
+
+[MIT](LICENSE)
